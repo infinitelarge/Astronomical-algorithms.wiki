@@ -21,4 +21,4 @@
 对儒略历，取 B = 0
 
 要求的儒略日即为：
-$JD = 1$
+$JD = \lfloor 365.25(Y+4716) \rfloor+\lfloor INT(30.6001(M+1)) \rfloor+D+B-1524.5 $
