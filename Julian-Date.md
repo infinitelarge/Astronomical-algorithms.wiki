@@ -43,14 +43,13 @@ BCD 的说明)，这导致得出一个 152.999 9998 的结果，它的
 $α=\lfloor (Z-1867216.25)/36524.25 \rfloor$，
 
 $A=Z+1+α-\lfloor α/4 \rfloor$
-然后计算
 
 $B = A+1524$
 
-C = INT((B-122.1)/365.25)
+$C = \lfloor (B-122.1)/365.25 \rfloor$
 
-D = INT(365.25C)
+$D = \lfloor 365.25C \rfloor$
 
-E = INT((B-D)/30.6001)
+$E = \lfloor (B-D)/30.6001 \rfloor$
 
-该月日期（带小数部分）则为：d = B - D - INT(30.6001E) 
+该月日期（带小数部分）则为：$ d = B - D - \lfloor 30.6001E \rfloor $
