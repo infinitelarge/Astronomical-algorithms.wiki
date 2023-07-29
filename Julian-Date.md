@@ -17,12 +17,12 @@
 若 M > 2，Y 和 M 不变，若 M =1 或 2，以 Y–1 代 Y，以M+12 代 M，换句话说，如果日期在 1 月或 2 月，则被看作是在前一年的 13 月或 14 月。
 
 对格里高利历有：
-$A = \lfloor (Y/100) rfloor\ B = 2 - A + \lfloor (A/4) rfloor\$
+$A = \lfloor (Y/100) \rfloor B = 2 - A + \lfloor (A/4) \rfloor$
 
 对儒略历，取 B = 0
 
 要求的儒略日即为：
-$JD = \lfloor 365.25(Y+4716) \rfloor+\lfloor 30.6001(M+1) \rfloor+D+B-1524.5 $
+$JD = \lfloor 365.25(Y+4716) \rfloor + \lfloor 30.6001(M+1) \rfloor+D+B-1524.5 $
 
 (使用数值 30.6 取代 30.6001 才是正确的，但我们仍使
 用 30.6001，以确保总能取得恰当的整数。事实上可用 30.601
