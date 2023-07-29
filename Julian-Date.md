@@ -25,3 +25,19 @@ JD:儒略日
 儒略日转年月日
 
 返回:(年int,月int,日int)
+
+### leapyear(year):
+
+year：年份int
+
+判断闰年
+
+返回(1闰年int或2平年int)
+
+###dayofyear(Y,M,D)
+
+Y年int,M月int,D日int
+
+今天是这一年的第几天
+
+返回int
