@@ -54,4 +54,4 @@ $E = \lfloor (B-D)/30.6001 \rfloor$
 
 该月日期（带小数部分）则为：
 
-$ d = B - D - \lfloor 30.6001E \rfloor $
+$d = B - D - \lfloor 30.6001E \rfloor$
