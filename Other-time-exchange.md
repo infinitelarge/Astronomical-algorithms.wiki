@@ -1,4 +1,4 @@
-#Greenwich to sidereal
+# Greenwich to sidereal
 
 `def greenwich_sidereal(JD):`
 
